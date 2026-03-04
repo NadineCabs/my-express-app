@@ -24,7 +24,8 @@ app.get('/about', (req, res) => {
     res.send('About Us.');
 });
 
-//Start the server
+// test
+//Start the servers
 app.listen(port, () => {
     console.log(`Server is running on http://localhost:${port}`);
 });
